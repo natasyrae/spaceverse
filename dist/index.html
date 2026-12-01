@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07111f" />
+    <title>SpaceVerse — Intelligent workspace, beautifully coordinated</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./booking.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="SpaceVerse home"><span class="brand-mark"><i></i><i></i><i></i></span><span>SPACEVERSE</span></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#explore">Explore</a><a href="#how">How it works</a><a href="#story">Case study</a>
+      </nav>
+      <div class="nav-actions"><button class="ghost-btn" id="themeToggle" aria-label="Toggle theme">◐</button><button class="outline-btn" id="signInBtn">Sign in</button><button class="primary-btn" id="demoBtn">Open demo</button></div>
+    </header>
+
+    <main id="top">
+      <section class="hero section-wrap">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="pulse-dot"></span> Intelligent workspace operations</div>
+          <h1>Make room for<br><em>better work.</em></h1>
+          <p class="hero-lede">SpaceVerse turns the complexity of modern workspaces into one calm, spatial interface — from the first floor plan to the final check-in.</p>
+          <div class="hero-cta"><button class="primary-btn large" id="heroExplore">Explore your workspace <span>↗</span></button><button class="text-btn" id="watchBtn"><span class="play">▶</span> See how it works</button></div>
+          <div class="hero-proof"><div class="avatar-stack"><span>AJ</span><span>MK</span><span>RS</span><span>+8</span></div><p><strong>12 teams</strong> already finding their flow<br><small>Illustrative demo workspace</small></p></div>
+        </div>
+        <div class="hero-visual reveal delay-1" aria-label="Illustration of a workspace floor plan">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="building-card"><div class="building-top"><span class="mono">NORTHSTAR / FLOOR 04</span><span class="live"><i></i> LIVE MAP</span></div>
+            <div class="floor-plan"><div class="room room-a"><span class="room-label">THE FORUM</span><b>↗</b><div class="table long"></div><span class="chair c1"></span><span class="chair c2"></span></div><div class="room room-b"><span class="room-label">STUDIO 02</span><div class="table round"></div><span class="chair c3"></span><span class="chair c4"></span><span class="chair c5"></span></div><div class="room room-c"><span class="room-label">FOCUS PODS</span><div class="pods"><i></i><i></i><i></i><i></i></div></div><div class="corridor"></div><div class="seat-map"><span class="seat filled"></span><span class="seat selected"></span><span class="seat"></span><span class="seat filled"></span><span class="seat"></span><span class="seat"></span><span class="seat filled"></span><span class="seat"></span><span class="seat selected"></span><span class="seat"></span><span class="seat"></span><span class="seat filled"></span></div></div>
+            <div class="building-bottom"><span><i class="legend available"></i> Available</span><span><i class="legend booked"></i> Booked</span><span class="map-action">Open 3D view <b>↗</b></span></div>
+          </div>
+          <div class="float-card occupancy"><span class="card-icon">◒</span><div><small>Current occupancy</small><strong>68% <em>↗ 12.4%</em></strong></div></div>
+          <div class="float-card next-booking"><span class="mini-calendar">24<br><small>OCT</small></span><div><small>Up next · 10:30</small><strong>Design sync</strong><span>Atlas room · 6 people</span></div></div>
+        </div>
+      </section>
+
+      <section class="marquee"><div>ONE PLATFORM <span>✦</span> EVERY SPACE <span>✦</span> BETTER DAYS <span>✦</span> ONE PLATFORM <span>✦</span> EVERY SPACE <span>✦</span> BETTER DAYS <span>✦</span></div></section>
+
+      <section class="section-wrap dashboard-section" id="explore">
+        <div class="section-intro reveal"><div><div class="eyebrow">01 / The command center</div><h2>Your workspace,<br><em>in one view.</em></h2></div><p>From a quick desk reservation to a full-floor pulse check, SpaceVerse makes every spatial decision feel clear, considered, and connected.</p></div>
+        <div class="dashboard-shell reveal delay-1"><aside class="sidebar"><div class="mini-brand"><span class="brand-mark"><i></i><i></i><i></i></span><span>spaceverse</span></div><div class="side-nav"><a class="active" href="#explore">⌂ <span>Overview</span></a><a href="#booking">⌗ <span>Find a space</span><b>3</b></a><a href="#calendar">◫ <span>Calendar</span></a><a href="#analytics">◒ <span>Analytics</span></a></div><div class="side-bottom"><a href="#story">⚙ <span>Settings</span></a><div class="user-mini"><span>JD</span><div><strong>Jordan Davis</strong><small>Member</small></div><b>···</b></div></div></aside>
+          <div class="dashboard-main"><div class="dash-header"><div><span class="mono subtle">THURSDAY, 24 OCTOBER 2024</span><h3>Good morning, Jordan <span>✦</span></h3></div><div class="dash-tools"><button class="icon-btn">⌕</button><button class="icon-btn notif" id="notifBtn">♧<i></i></button><span class="user-avatar">JD</span></div></div>
+            <div class="dash-grid"><article class="dash-card welcome-card"><div class="card-head"><span class="eyebrow">Today at a glance</span><span class="weather">☼ 18° C</span></div><h4>Make space for<br><em>what matters.</em></h4><p>You have 2 bookings today across Northstar HQ.</p><button class="text-btn" id="dashExplore">View your day <span>↗</span></button></article>
+              <article class="dash-card metric-card"><div class="card-head"><span>Workspace pulse</span><span class="card-menu">···</span></div><div class="metric-number">68<span>%</span></div><div class="metric-label">occupied right now <span class="positive">↗ 12.4%</span></div><div class="sparkline"><i style="height:28%"></i><i style="height:46%"></i><i style="height:38%"></i><i style="height:64%"></i><i style="height:52%"></i><i style="height:76%"></i><i style="height:68%"></i><i style="height:88%"></i><i style="height:74%"></i><i style="height:94%"></i></div><div class="chart-labels"><span>8am</span><span>Now</span></div></article>
+              <article class="dash-card booking-card" id="booking"><div class="card-head"><span>Next booking</span><span class="status-pill">Confirmed</span></div><div class="booking-time"><strong>10:30</strong><span>AM<br>—<br>11:30 AM</span></div><div class="booking-place"><span class="place-icon">▦</span><div><strong>Design sync</strong><span>Atlas Room · Floor 04</span></div><b>↗</b></div><div class="booking-people"><div class="avatar-stack"><span>JD</span><span>MK</span><span>+4</span></div><span>6 participants</span></div></article>
+              <article class="dash-card spaces-card"><div class="card-head"><span>Spaces for you</span><button class="text-btn" id="allSpaces">See all</button></div><div class="space-row"><span class="space-thumb forum"></span><div><strong>The Forum</strong><span>Boardroom · 8 seats</span></div><button class="seat-btn book-space" data-space="The Forum">Book</button></div><div class="space-row"><span class="space-thumb studio"></span><div><strong>Studio 02</strong><span>Creative room · 12 seats</span></div><button class="seat-btn book-space" data-space="Studio 02">Book</button></div><div class="space-row"><span class="space-thumb focus"></span><div><strong>Focus Pods</strong><span>Individual · 1 seat</span></div><button class="seat-btn book-space" data-space="Focus Pods">Book</button></div></article>
+              <article class="dash-card activity-card"><div class="card-head"><span>Recent activity</span><span class="card-menu">···</span></div><div class="activity-item"><span class="activity-dot cyan"></span><div><strong>Booking confirmed</strong><span>The Forum · Today at 9:42</span></div><b>›</b></div><div class="activity-item"><span class="activity-dot violet"></span><div><strong>Added to favourites</strong><span>Studio 02 · Yesterday</span></div><b>›</b></div><div class="activity-item"><span class="activity-dot green"></span><div><strong>Checked in</strong><span>Focus Pod 04 · Tue, 22 Oct</span></div><b>›</b></div></article>
+            </div></div>
+        </div>
+      </section>
+
+      <section class="section-wrap explorer-section" id="how"><div class="section-intro reveal"><div><div class="eyebrow">02 / Spatial intelligence</div><h2>See the room<br><em>before you arrive.</em></h2></div><p>Every room has a rhythm. Explore it in 3D, understand its capacity at a glance, and choose the exact seat that fits your day.</p></div>
+        <div class="explorer reveal delay-1"><div class="explorer-toolbar"><div><span class="mono subtle">NORTHSTAR HQ</span><strong>Floor 04 / The Forum</strong></div><div class="segmented"><button class="active">3D view</button><button>Floor plan</button></div><div class="explorer-actions"><button class="icon-btn">⌖</button><button class="icon-btn">⛶</button></div></div><div class="scene"><div class="scene-grid"></div><div class="room-3d"><div class="back-wall"><span class="window"></span><span class="window"></span><span class="art">SV</span></div><div class="side-wall"></div><div class="floor"></div><div class="table-3d"><span></span><span></span><span></span><span></span><i></i></div><div class="monitor"></div><div class="plant"><i></i><i></i><i></i><b></b></div><div class="avatar avatar-one"><i></i><b></b></div><div class="avatar avatar-two"><i></i><b></b></div><div class="seat-tooltip"><span class="pulse-dot"></span><strong>Seat A-04</strong><small>Available · Window side</small><button class="primary-btn" id="selectSeat">Select this seat</button></div></div><div class="scene-side"><span class="mono">ROOM DETAILS</span><h3>The Forum</h3><p>Executive boardroom · Northstar HQ</p><div class="detail-line"><span>Capacity</span><strong>8 people</strong></div><div class="detail-line"><span>Available seats</span><strong class="cyan-text">3 of 8</strong></div><div class="detail-line"><span>Facilities</span><strong>Screen · Whiteboard</strong></div><button class="primary-btn full" id="reserveRoom">Reserve the room</button><button class="text-btn full-text">View room calendar ↗</button></div></div>
+      </section>
+
+      <section class="section-wrap story-section" id="story"><div class="story-copy reveal"><div class="eyebrow">03 / The SpaceVerse difference</div><h2>Less searching.<br><em>More doing.</em></h2><p>Good workspace software should disappear into the work. We built SpaceVerse around that simple idea: make the invisible systems of a building feel intuitive, useful, and even a little beautiful.</p><button class="outline-btn" id="caseStudyBtn">Read the case study ↗</button></div><div class="principles reveal delay-1"><div class="principle"><span>01</span><strong>Spatial, by default</strong><p>Navigate real spaces instead of abstract rows and columns.</p></div><div class="principle"><span>02</span><strong>Calm under pressure</strong><p>Clear states, graceful conflicts, and thoughtful feedback.</p></div><div class="principle"><span>03</span><strong>Human in the loop</strong><p>Transparent recommendations that keep people in control.</p></div></div></section>
+
+      <section class="cta-section"><div class="cta-glow"></div><div class="eyebrow">Your next productive day starts here</div><h2>Find your<br><em>better space.</em></h2><button class="primary-btn large" id="finalDemoBtn">Open the interactive demo <span>↗</span></button></section>
+    </main>
+    <footer class="footer"><a class="brand" href="#top"><span class="brand-mark"><i></i><i></i><i></i></span><span>SPACEVERSE</span></a><span>Intelligent workspace operations / Portfolio concept</span><span class="mono">© 2024 SPACEVERSE</span></footer>
+
+    <div class="toast" id="toast" role="status"><span>✦</span><div><strong id="toastTitle">Booking updated</strong><small id="toastBody">Your workspace is ready.</small></div><button id="toastClose" aria-label="Close notification">×</button></div>
+    <div class="modal-backdrop" id="modal"><div class="modal booking-modal"><button class="modal-close" id="modalClose" aria-label="Close booking form">×</button><div class="eyebrow">Reserve a space</div><h3 id="modalTitle">Book your workspace</h3><p id="modalBody">Choose a date and time. The server checks for overlapping bookings before saving.</p><form id="bookingForm"><label>Space<select id="bookingSpace" name="spaceId" required></select></label><div class="form-grid"><label>Date<input id="bookingDate" name="date" type="date" required></label><label>People<input id="bookingAttendees" name="attendees" type="number" min="1" value="1" required></label></div><div class="form-grid"><label>Start<input id="bookingStart" name="start" type="time" value="09:00" required></label><label>End<input id="bookingEnd" name="end" type="time" value="10:00" required></label></div><label>Purpose<input id="bookingPurpose" name="purpose" placeholder="e.g. Design review" minlength="3" required></label><div class="form-error" id="bookingError" role="alert"></div><button class="primary-btn full" type="submit" id="bookingSubmit">Confirm booking</button></form></div></div>
+    <script src="./app.js"></script>
+  </body>
+</html>

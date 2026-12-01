@@ -1,0 +1,8 @@
+{
+  "name": "spaceverse-local",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack workspace booking application for SpaceVerse",
+  "scripts": { "start": "docker compose up -d --build", "down": "docker compose down", "test": "npm.cmd --prefix frontend test", "test:e2e": "npm.cmd --prefix frontend run test:e2e" },
+  "engines": { "node": ">=18" }
+}

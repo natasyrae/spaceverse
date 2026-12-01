@@ -1,0 +1,40 @@
+name: spaceverse-local
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: spaceverse
+      POSTGRES_USER: spaceverse
+      POSTGRES_PASSWORD: spaceverse_local_only
+    ports:
+      - "55432:5432"
+    volumes:
+      - spaceverse_pgdata:/var/lib/postgresql/data
+      - ./db/migrations:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U spaceverse -d spaceverse"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  api:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgres://spaceverse:spaceverse_local_only@db:5432/spaceverse?sslmode=disable
+      PORT: 8080
+      SESSION_SECRET: local-spaceverse-session-secret
+      CORS_ORIGIN: http://localhost:3000
+    ports:
+      - "8080:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+  web:
+    build: ./frontend
+    environment:
+      NEXT_PUBLIC_API_URL: http://localhost:8080
+    ports:
+      - "3000:3000"
+    depends_on:
+      - api
+volumes:
+  spaceverse_pgdata:

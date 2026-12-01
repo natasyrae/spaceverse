@@ -1,0 +1,10 @@
+node_modules/
+.next/
+coverage/
+*.log
+.env
+frontend/.env.local
+backend/.env
+data/*.json
+frontend/test-results/
+frontend/playwright-report/
