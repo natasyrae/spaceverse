@@ -3,6 +3,7 @@ import { validateBookingDetails } from './booking-validation';
 
 const now = new Date('2026-12-01T10:00:00');
 const validBooking = {
+  purpose: 'Team sync',
   startAt: '2026-12-01T11:00',
   endAt: '2026-12-01T12:00',
   attendees: 2,
@@ -25,5 +26,9 @@ describe('booking form validation', () => {
 
   it('rejects attendees above the room capacity', () => {
     expect(validateBookingDetails({ ...validBooking, attendees: 9 })).toBe('This space supports up to 8 people.');
+  });
+
+  it('rejects a purpose that is too short', () => {
+    expect(validateBookingDetails({ ...validBooking, purpose: 'Hi' })).toBe('Add a short purpose for the booking.');
   });
 });

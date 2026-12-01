@@ -84,6 +84,7 @@ export default function DashboardClient() {
     const formStart = String(formData.get('startAt') || startAt);
     const formEnd = String(formData.get('endAt') || endAt);
     const validationError = validateBookingDetails({
+      purpose: formPurpose,
       startAt: formStart,
       endAt: formEnd,
       attendees: formAttendees,

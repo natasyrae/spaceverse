@@ -1,4 +1,5 @@
 export type BookingValidationInput = {
+  purpose: string;
   startAt: string;
   endAt: string;
   attendees: number;
@@ -6,7 +7,11 @@ export type BookingValidationInput = {
   now?: Date;
 };
 
-export function validateBookingDetails({ startAt, endAt, attendees, capacity, now = new Date() }: BookingValidationInput): string | null {
+export function validateBookingDetails({ purpose, startAt, endAt, attendees, capacity, now = new Date() }: BookingValidationInput): string | null {
+  if (purpose.trim().length < 3) {
+    return 'Add a short purpose for the booking.';
+  }
+
   const start = new Date(startAt);
   const end = new Date(endAt);
 
