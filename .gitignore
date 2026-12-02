@@ -8,3 +8,6 @@ backend/.env
 data/*.json
 frontend/test-results/
 frontend/playwright-report/
+*.tmp
+.DS_Store
+Thumbs.db
