@@ -10,4 +10,12 @@ npm start
 
 Then visit `http://localhost:3000`. API health is available at `http://localhost:8080/health`.
 
+## Quick checks
+
+Run the frontend unit tests with:
+
+```powershell
+npm test
+```
+
 The primary source directories are `frontend/`, `backend/`, and `db/migrations/`. See [docs/PROJECT_STATUS.md](docs/PROJECT_STATUS.md) for evidence-backed scope and remaining work.
