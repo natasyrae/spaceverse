@@ -35,4 +35,8 @@ describe('booking form validation', () => {
   it('rejects a booking with no attendees', () => {
     expect(validateBookingDetails({ ...validBooking, attendees: 0 })).toBe('At least one attendee is required.');
   });
+
+  it('rejects malformed date input', () => {
+    expect(validateBookingDetails({ ...validBooking, startAt: 'not-a-date' })).toBe('Choose a valid start and end time.');
+  });
 });
