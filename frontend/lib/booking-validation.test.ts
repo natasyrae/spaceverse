@@ -31,4 +31,8 @@ describe('booking form validation', () => {
   it('rejects a purpose that is too short', () => {
     expect(validateBookingDetails({ ...validBooking, purpose: 'Hi' })).toBe('Add a short purpose for the booking.');
   });
+
+  it('rejects a booking with no attendees', () => {
+    expect(validateBookingDetails({ ...validBooking, attendees: 0 })).toBe('At least one attendee is required.');
+  });
 });
