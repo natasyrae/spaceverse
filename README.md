@@ -10,6 +10,17 @@ npm start
 
 Then visit `http://localhost:3000`. API health is available at `http://localhost:8080/health`.
 
+### Prerequisites
+
+- Docker Desktop with Compose support
+- Node.js 18 or newer for the local test command
+
+Stop the stack when you are done with:
+
+```powershell
+npm run down
+```
+
 ## Quick checks
 
 Run the frontend unit tests with:
